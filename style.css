@@ -1,0 +1,43 @@
+body {
+  background: #d3d3d3;
+  margin: 0;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  margin-top: 20px;
+}
+
+/* Chocolate Bar Container */
+.choco-bar {
+  display: inline-block;
+  margin-top: 40px;
+  border: 4px solid #a52a2a; /* outer border */
+  padding: 5px;
+  background: #d2691e;
+}
+
+/* Row using flex */
+.row {
+  display: flex;
+}
+
+/* Each chocolate piece */
+.piece {
+  width: 60px;
+  height: 60px;
+  margin: 2px;
+  padding: 5px;
+  background: #f4a460; /* chocolate inner */
+  border: 2px solid #a52a2a; /* brown border */
+  box-sizing: border-box;
+}
+
+/* Image inside */
+.piece img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
